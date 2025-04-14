@@ -4,27 +4,24 @@
 A terminal-based text adventure game written in Java. The game world, rooms, and plot are fully configurable via external JSON files.
 
 ## How to Run
-1. Compile the Java files:
+1. Open cmd and navigate to folder with .jar file
+1. Run the game:
    ```
-   javac -cp .:json.jar src/main/*.java src/main/models/*.java src/utils/*.java
-   ```
-
-2. Run the game:
-   ```
-   java -cp .:json.jar src/main/Game
+   java -jar TextAdventureGame.jar
    ```
 
 ## Requirements
-- Java 8+
-- `org.json` library (https://github.com/stleary/JSON-java)
+- Java 21+
 
-## Features
-- Configurable game world (rooms, items, NPCs)
-- Commands.Command pattern for input handling
-- Clean OOP design
-- Error handling and user feedback
+## Used Libreries
+- `jaskson-core-2.18.0` https://github.com/FasterXML/jackson-core
+- `jaskson-databind-2.18.0` https://github.com/FasterXML/jackson-databind
+- `jaskson-annotations-2.18.0` https://github.com/FasterXML/jackson-annotations
 
 ## Controls
-- `look` - Describe current room
-- `go [direction]` - Move to another room
-- `exit` - Quit the game
+- `end` - Quit the game
+- `help` - Show all commands
+- `hint` - Gives hint for current room
+- `interact` - Interacts if possible
+- `move [direction]` - Moves to different room
+- `use [what to use]` - Use item if possible
