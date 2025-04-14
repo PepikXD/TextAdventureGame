@@ -1,0 +1,71 @@
+{
+  "rootNode": {
+    "npcText": "Ech... kdo jsi a proč mě rušíš v mém plesnivění?",
+    "options": [
+      {
+        "optionText": "Jsem tvůj přítel. Chci ti pomoct najít smysl života.",
+        "nextNode": {
+          "npcText": "Smysl? Já jsem starý rohlík. Už dávno nemám žádný smysl...",
+          "options": [
+            {
+              "optionText": "Ale můžeš se stát strouhankou! Pomáhat řízkům napříč světem!",
+              "nextNode": {
+                "npcText": "Strouhankou? Ty myslíš... být součástí něčeho většího?",
+                "options": [
+                  {
+                    "optionText": "Přesně tak. Bez tebe by řízky nebyly dokonalé.",
+                    "nextNode": {
+                      "npcText": "*Rohlík se rozpláče* Děkuji... děkuji ti. Přines mi struhadlo a jdeme na to!",
+                      "options": []
+                    },
+                    "outcomeText": null,
+                    "reciveItem": {
+                      "item": {
+                        "name": "Strouhanka",
+                        "description": "Strouhanka na obalení řízku",
+                        "interactionFilePath": null
+                      },
+                      "quantity": 1
+                    }
+                  },
+                  {
+                    "optionText": "Nebo můžeš zplesnivět v míru. Tvoje volba.",
+                    "nextNode": {
+                      "npcText": "Hmm... možná plesnivění je přece jen pohodlnější. Nech mě být, filozofe.",
+                      "options": []
+                    },
+                    "outcomeText": null,
+                    "reciveItem": null
+                  }
+                ]
+              },
+              "outcomeText": null,
+              "reciveItem": null
+            },
+            {
+              "optionText": "Nechceš radši na kompost?",
+              "nextNode": {
+                "npcText": "Jak se opovažuješ?! Kompost je pro banánové slupky, ne pro mě!",
+                "options": []
+              },
+              "outcomeText": null,
+              "reciveItem": null
+            }
+          ]
+        },
+        "outcomeText": null,
+        "reciveItem": null
+      },
+      {
+        "optionText": "Promiň, spletl jsem si tě s croissantem.",
+        "nextNode": {
+          "npcText": "Pche! Amatér. Jdi si plést pečivo jinam.",
+          "options": []
+        },
+        "outcomeText": null,
+        "reciveItem": null
+      }
+    ]
+  }
+
+}

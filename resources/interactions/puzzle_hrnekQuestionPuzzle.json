@@ -1,0 +1,11 @@
+{
+  "introSpeach": "Hrnek: Co tu chceš?\nTy: Hledám misky abych se mohl obalit\nHrnek: Misky mám, ale nebude to jen tak. Napřed mi musíš odpovědět správně na mojí hádanku",
+  "questionText": "Mám uši, ale neslyším,\nvoda ve mně klidně bublá.\nNa plotně si často sedím,\nvečeři ti s chutí uvařím.",
+  "correctAnswer": "hrnec",
+  "rewardItem": {
+    "name": "miska",
+    "description": "Miska do které jdou nasypat sypké ingredience na oblaní řízku",
+    "interactionFilePath": "resources/interactions/use_miskuUse.json"
+  },
+  "itemCount": 3
+}

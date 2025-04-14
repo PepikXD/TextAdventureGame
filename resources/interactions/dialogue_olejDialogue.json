@@ -1,0 +1,74 @@
+{
+  "rootNode": {
+    "npcText": "Tady olej. Co chceš, smrtelníku?",
+    "options": [
+      {
+        "optionText": "Potřebuji, abys mě osmažil.",
+        "nextNode": {
+          "npcText": "Cože?! Proč bych to dělal?",
+          "options": [
+            {
+              "optionText": "Chci být křupavý jako ten nejlepší řízek na světě.",
+              "nextNode": {
+                "npcText": "Hmm... rozumný důvod. Ale co z toho budu mít já?",
+                "options": [
+                  {
+                    "optionText": "Slávu v kuchařském světě!",
+                    "outcomeText": "Olej přikývl. 'Připrav se na horkou lázeň, hrdino!'",
+                    "nextNode": null,
+                    "reciveItem": {
+                      "item": {
+                        "name": "Olej",
+                        "description": "olej na smažení",
+                        "interactionFilePath": null
+                      },
+                      "quantity": 1
+                    }
+                  },
+                  {
+                    "optionText": "Nic. Ale pomůžeš splnit můj osud.",
+                    "nextNode": {
+                      "npcText": "Jsi blázen... ale dobrá. Pojď ke mně.",
+                      "options": []
+                    },
+                    "outcomeText": null,
+                    "reciveItem": {
+                      "item": {
+                        "name": "Olej",
+                        "description": "olej na smažení",
+                        "interactionFilePath": null
+                      },
+                      "quantity": 1
+                    }
+                  }
+                ]
+              },
+              "outcomeText": null,
+              "reciveItem": null
+            },
+            {
+              "optionText": "Jen tak. Mám chuť na smažení.",
+              "nextNode": {
+                "npcText": "To nestačí! Přijď, až budeš mít lepší důvod.",
+                "options": []
+              },
+              "outcomeText": null,
+              "reciveItem": null
+            }
+          ]
+        },
+        "outcomeText": null,
+        "reciveItem": null
+      },
+      {
+        "optionText": "Jen se dívám. Oleji.",
+        "nextNode": {
+          "npcText": "Pak nešplíchej kolem. Mám práci.",
+          "options": []
+        },
+        "outcomeText": null,
+        "reciveItem": null
+      }
+    ]
+  }
+}

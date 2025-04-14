@@ -1,0 +1,6 @@
+{
+  "maxNumber": 20,
+  "requiredCorrect": 4,
+  "numberCount": 10,
+  "maxGuesses": 8
+}

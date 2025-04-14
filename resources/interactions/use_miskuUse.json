@@ -1,0 +1,11 @@
+{
+  "itemsRequired": [
+    "miska"
+  ],
+  "keepReqItems": true,
+  "returnItem": {
+    "name": "mouka",
+    "description": "Mouka na obalení řízku",
+    "interactionFilePath": null
+  }
+}

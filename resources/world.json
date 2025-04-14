@@ -1,0 +1,114 @@
+{
+  "introText": "Jednoho krsného dne se probouzíš jako kuřecí prso v lednici a tvoje životní poslání je se stát nejlepším řízkem na světě.\nBěhem své cesty musíš nasbírat vše potřebné ke své proměně. Kdyby jsi někdy nevěděl, vždy je tu Moudrý Sýr který vždy pomůže",
+  "winMessage": "Výborná práce, dostal jsi se až na konec. Nyní s můžeš podívat jak by jsi dopadl podle tebou nasbíraných věcí.\nNemáš vajíčko,strouhanku nebo mouku? -> Pořádně jsi se nobalil a nejspi správný řízek\nNemáš misky? -> Obalování muselo být velmi nepříjemný, ale nějak se to dá\nNemáš olej? -> Spálil jsi se a je z tebe jenom kus černýho NIC",
+  "endRoom": "talir",
+  "startRoom": "lednice",
+  "rooms": {
+    "lednice": {
+      "name": "Lednice",
+      "description": "Zde jsi se probudil a taky tu vždu najdeš pomoc",
+      "hint": "Zeptej se Moudrého Sýra jak se dělá řízek (Využij command interact)",
+      "exits": [
+        "kuchyn"
+      ],
+      "npc": {
+        "name": "Moudrý sýr",
+        "interactionFilePath": "resources/interactions/dialogue_moudrySyrDialogue.json"
+      }
+    },
+    
+    "kuchyn": {
+      "name": "Kuchyň",
+      "description": "Centrální místo odkud se dostaneš skoro všude",
+      "hint": "Prozkoumej co můžeš (Využij command move) - lednice, linka, talir, spiz, skrin_na_nadobi, dvorek",
+      "exits": [
+        "lednice",
+        "talir",
+        "prkenko",
+        "spiz",
+        "skrin_na_nadobi",
+        "dvorek"
+      ],
+      "npc": null
+    },
+    
+    "dvorek": {
+      "name": "Dvorek",
+      "description": "Dvorek na kterém se vyskytují slepice",
+      "hint": "Zkus si promluvit se slepicí (Využij command interact)",
+      "exits": [
+        "kuchyn"
+      ],
+      "npc": {
+        "name": "Slepice",
+        "interactionFilePath": "resources/interactions/puzzle_slepiceQuestionPuzzle.json"
+      }
+    },
+    
+    "skrin_na_nadobi": {
+      "name": "Skříň na nádobí",
+      "description": "Skříňka plná nádobí a jiných nádob",
+      "hint": "Zkus si promluvit s Hrnkem (Využij command interact)",
+      "exits": [
+        "kuchyn",
+        "spiz"
+      ],
+      "npc": {
+        "name": "Hrnek",
+        "interactionFilePath": "resources/interactions/puzzle_hrnekQuestionPuzzle.json"
+      }
+    },
+    
+    "spiz": {
+      "name": "Spiž",
+      "description": "Spižírna plná všemožných ingediencí a dalších.",
+      "hint": "Zkus si promluvit se Starým zapomenutým rohlíkem bez smyslu života (Využij command interact)\nZkus využít misku pokud ji máš (Využij command use)",
+      "exits": [
+        "kuchyn",
+        "skrin_na_nadobi"
+      ],
+      "npc": {
+        "name": "Starý zapomenutý rohlíke bez smyslu života",
+        "interactionFilePath": "resources/interactions/dialogue_staryRohlikDialogue.json"
+      }
+    },
+    
+    "prkenko": {
+      "name": "Prkénko na krájení",
+      "description": "Prkénko na krájení všemožných ingrediencí a ŘÍZKŮ!!!",
+      "hint": "Budeš se muset vyhnout nekalým úmyslům nože (Využij command interact)",
+      "exits": [
+        "linka",
+        "panev"
+      ],
+      "npc": {
+        "name": "Nůž",
+        "interactionFilePath": "resources/interactions/challange_nuzChallange.json"
+      }
+    },
+    
+    "panev": {
+      "name": "Pánev",
+      "description": "Rozpálené pánev o kterou se jednoduše spálíš",
+      "hint": "Zkus si promluvit s Olejem (Využij command interact)",
+      "exits": [
+        "prkenko",
+        "kuchyn",
+        "talir"
+      ],
+      "npc": {
+        "name": "Olej",
+        "interactionFilePath": "resources/interactions/dialogue_olejDialogue.json"
+      }
+    },
+    
+    "talir": {
+      "name": "Talíř",
+      "description": "Čistý talíř, kde zjistíš jak dobře si ze sebe udělal řízek",
+      "hint": "",
+      "exits": null,
+      "npc": null
+    }
+  }
+}
+

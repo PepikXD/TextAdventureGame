@@ -1,0 +1,22 @@
+{
+  "rootNode": {
+    "npcText": "Vítej, mohu ti být nápomocný",
+    "options": [
+      {
+        "optionText": "Potřebuji recept na řízek",
+        "nextNode": {
+          "npcText": "Připrav maso\nMaso jemně naklepej paličkou na řízky. Snaž se, aby byly stejně silné (asi 1 cm). Osol a opepři z obou stran.\n\nObal řízky\nPřiprav si tři misky:\n\ndo první dej hladkou mouku\n\ndo druhé rozšlehej vejce\n\ndo třetí nasyp strouhanku\nKaždý řízek obal nejdříve v mouce (oklepat přebytek), potom ve vejci a nakonec důkladně ve strouhance. Můžeš jemně přitlačit, aby držela.\n\nSmaž řízky\nNa pánvi nebo v hlubším kastrolu rozehřej dostatečné množství oleje nebo sádla (řízek by měl být do poloviny ponořený). Smaž na střední teplotě dozlatova z obou stran, asi 3–4 minuty na každé straně. Poté nech okapat na papírové utěrce.",
+          "options": []
+        },
+        "outcomeText": null,
+        "reciveItem": null
+      },
+      {
+        "optionText": "Asi ne",
+        "nextNode": null,
+        "outcomeText": null,
+        "reciveItem": null
+      }
+    ]
+  }
+}

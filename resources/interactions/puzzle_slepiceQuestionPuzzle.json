@@ -1,0 +1,11 @@
+{
+  "introSpeach": "Slepice: Chceš po mě něco?\nTy: Sháním vajíčko abych ze sebe ohl udělat pořádný řízek\nslepice: Vajíčko mám, ale nebude to jen tak. Napřed mi musíš odpovědět správně na mojí hádanku",
+  "questionText": "Bílá paní po dvoře běhá,\nzobákem do země čte si dějiny.\nNeskrývá zlato, ale ho dává —\nco je to za dámu, co snáší perly bez šňůry?",
+  "correctAnswer": "slepice",
+  "rewardItem": {
+    "name": "Vajíčko",
+    "description": "Vajíčko na obalení řízku",
+    "interactionFilePath": null
+  },
+  "itemCount": 1
+}
