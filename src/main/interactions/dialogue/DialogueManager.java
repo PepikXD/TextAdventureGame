@@ -1,13 +1,14 @@
 package main.interactions.dialogue;
 
-import java.util.Scanner;
+import java.util.*;
 
 public class DialogueManager {
    
    /**
     * Runs the dialog
+    *
     * @param startNode start node parsed from JSON file
-    * @param npcName npc name
+    * @param npcName   npc name
     */
    public static void startDialogue(DialogueNode startNode, String npcName) {
       Scanner scanner = new Scanner(System.in);

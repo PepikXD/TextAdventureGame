@@ -6,11 +6,12 @@ import java.util.*;
 
 
 public class Inventory {
-   private Map<String, InventoryEntry> items;
+   
+   private final Map <String, InventoryEntry> items;
    
    
    public Inventory() {
-      items = new HashMap<>();
+      items = new HashMap <>();
    }
    
    public Item getItem(String itemName) {
@@ -30,12 +31,12 @@ public class Inventory {
       System.out.println(quantity + "x " + item.getName() + " Přidáno do inventáře");
    }
    
-   public void addItem(Item item){
-      addItem(item,1);
+   public void addItem(Item item) {
+      addItem(item, 1);
    }
    
-   public boolean removeItem(String itemName){
-      return removeItem(itemName,1);
+   public boolean removeItem(String itemName) {
+      return removeItem(itemName, 1);
    }
    
    public boolean removeItem(String itemName, int quantity) {
@@ -69,7 +70,7 @@ public class Inventory {
       }
    }
    
-   public boolean hasItems(Collection<String> items) {
+   public boolean hasItems(Collection <String> items) {
       return this.items.keySet().containsAll(items);
    }
    

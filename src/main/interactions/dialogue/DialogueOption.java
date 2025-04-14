@@ -4,12 +4,14 @@ import main.*;
 import main.inventory.*;
 
 public class DialogueOption {
+   
    private String optionText;
    private DialogueNode nextNode;
    private String outcomeText;
    private InventoryEntry reciveItem;
    
-   public DialogueOption() {}
+   public DialogueOption() {
+   }
    
    public DialogueOption(String optionText, DialogueNode nextNode, String outcomeText, InventoryEntry reciveItem) {
       this.optionText = optionText;
@@ -52,15 +54,15 @@ public class DialogueOption {
    
    /**
     * Runs the outcome of the selected option
-    *    Prints outcome text if exist
-    *    Gives item if exist
+    * Prints outcome text if exist
+    * Gives item if exist
     */
    public void triggerOutcome() {
       if (getOutcomeText() != null) {
          System.out.println(getOutcomeText());
       }
-      if (getReciveItem() != null){
-         System.out.println("Dostal jsi: " +getReciveItem().getItem().getName() + " x" + getReciveItem().getQuantity());
+      if (getReciveItem() != null) {
+         System.out.println("Dostal jsi: " + getReciveItem().getItem().getName() + " x" + getReciveItem().getQuantity());
          GameEngine.getInstance().getWorld().getInventory().addItem(getReciveItem().getItem(), getReciveItem().getQuantity());
       }
    }

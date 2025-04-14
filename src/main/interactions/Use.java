@@ -5,9 +5,9 @@ import main.models.*;
 
 import java.util.*;
 
-public class Use implements Interaction{
+public class Use implements Interaction {
    
-   private List<String> itemsRequired;
+   private List <String> itemsRequired;
    private boolean keepReqItems;
    private Item returnItem;
    
@@ -22,14 +22,14 @@ public class Use implements Interaction{
    
    /**
     * Checks if user has required items, if yes then adds the return item to inventory.
-    * If required items should be deleted, they will be romoved from inventory 
+    * If required items should be deleted, they will be romoved from inventory
     */
    @Override
    public void interact() {
-      if (GameEngine.getInstance().getWorld().getInventory().hasItems(itemsRequired)){
+      if (GameEngine.getInstance().getWorld().getInventory().hasItems(itemsRequired)) {
          GameEngine.getInstance().getWorld().getInventory().addItem(returnItem);
       }
-      if (!keepReqItems){
+      if (! keepReqItems) {
          itemsRequired.forEach(item -> GameEngine.getInstance().getWorld().getInventory().removeItem(item));
       }
    }
@@ -58,5 +58,5 @@ public class Use implements Interaction{
       this.returnItem = returnItem;
    }
    
-
+   
 }

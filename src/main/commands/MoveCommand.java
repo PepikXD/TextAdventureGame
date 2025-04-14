@@ -2,7 +2,7 @@ package main.commands;
 
 import main.*;
 
-public class MoveCommand implements Command{
+public class MoveCommand implements Command {
    
    @Override
    public void execute(String[] args, CommandProcessor commandProcessor) {
@@ -15,7 +15,7 @@ public class MoveCommand implements Command{
          return;
       }
       
-      if (!world.getCurrentRoom().getExits().contains(where)){ //can he move from current room to where
+      if (! world.getCurrentRoom().getExits().contains(where)) { //can he move from current room to where
          System.out.println("Tam odsud nemůžeš");
          return;
       }

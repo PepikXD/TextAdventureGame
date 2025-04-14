@@ -4,7 +4,7 @@ import com.fasterxml.jackson.annotation.*;
 import main.*;
 import main.interactions.dialogue.*;
 
-public class Dialogue implements Interaction{
+public class Dialogue implements Interaction {
    
    DialogueNode rootNode;
    

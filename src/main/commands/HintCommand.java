@@ -2,7 +2,7 @@ package main.commands;
 
 import main.*;
 
-public class HintCommand implements Command{
+public class HintCommand implements Command {
    
    @Override
    public void execute(String[] args, CommandProcessor commandProcessor) {

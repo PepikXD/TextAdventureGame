@@ -3,6 +3,7 @@ package main.inventory;
 import main.models.*;
 
 public class InventoryEntry {
+   
    private Item item;
    private int quantity;
    

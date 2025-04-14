@@ -5,7 +5,7 @@ import main.models.*;
 
 import java.util.*;
 
-public class Puzzle implements Interaction{
+public class Puzzle implements Interaction {
    
    private String introSpeach;
    private String questionText;
@@ -34,8 +34,8 @@ public class Puzzle implements Interaction{
       
       System.out.println(introSpeach);
       System.out.println("Otázka: " + questionText);
-      while (tryCounter < 3){
-         System.out.println("Pokus " + (tryCounter+1)+"/3");
+      while (tryCounter < 3) {
+         System.out.println("Pokus " + (tryCounter + 1) + "/3");
          System.out.println("Tvoje odpověď?: ");
          System.out.print(">>> ");
          
@@ -101,5 +101,5 @@ public class Puzzle implements Interaction{
       this.rewardItem = rewardItem;
    }
    
-
+   
 }

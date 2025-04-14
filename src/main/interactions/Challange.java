@@ -4,7 +4,7 @@ import com.fasterxml.jackson.annotation.*;
 
 import java.util.*;
 
-public class Challange implements Interaction{
+public class Challange implements Interaction {
    
    private int maxNumber;
    private int requiredCorrect;
@@ -33,7 +33,7 @@ public class Challange implements Interaction{
       numbers = generateNumbers();
       
       Scanner scanner = new Scanner(System.in);
-      Set<Integer> correctGuesses = new HashSet<>();
+      Set <Integer> correctGuesses = new HashSet <>();
       
       System.out.println("Uhodni čísla");
       System.out.println("Je tady " + numberCount + " čísel mezi 1 a " + maxNumber + ".");
@@ -76,11 +76,12 @@ public class Challange implements Interaction{
    
    /**
     * Generates random numbers
+    *
     * @return Sent of random numbers
     */
-   private Set<Integer> generateNumbers() {
+   private Set <Integer> generateNumbers() {
       Random rand = new Random();
-      Set<Integer> numbers = new HashSet<>();
+      Set <Integer> numbers = new HashSet <>();
       while (numbers.size() < numberCount) {
          numbers.add(rand.nextInt(maxNumber) + 1);
       }
@@ -128,6 +129,5 @@ public class Challange implements Interaction{
       return numbers;
    }
    
-
    
 }

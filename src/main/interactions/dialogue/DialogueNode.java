@@ -1,14 +1,16 @@
 package main.interactions.dialogue;
 
-import java.util.List;
+import java.util.*;
 
 public class DialogueNode {
+   
    private String npcText;
-   private List<DialogueOption> options;
+   private List <DialogueOption> options;
    
-   public DialogueNode() {}
+   public DialogueNode() {
+   }
    
-   public DialogueNode(String npcText, List<DialogueOption> options) {
+   public DialogueNode(String npcText, List <DialogueOption> options) {
       this.npcText = npcText;
       this.options = options;
    }
@@ -17,7 +19,7 @@ public class DialogueNode {
       return npcText;
    }
    
-   public List<DialogueOption> getOptions() {
+   public List <DialogueOption> getOptions() {
       return options;
    }
    
