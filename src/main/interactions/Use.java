@@ -20,6 +20,10 @@ public class Use implements Interaction{
       this.keepReqItems = keepReqItems;
    }
    
+   /**
+    * Checks if user has required items, if yes then adds the return item to inventory.
+    * If required items should be deleted, they will be romoved from inventory 
+    */
    @Override
    public void interact() {
       if (GameEngine.getInstance().getWorld().getInventory().hasItems(itemsRequired)){

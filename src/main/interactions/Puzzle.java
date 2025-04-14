@@ -24,6 +24,9 @@ public class Puzzle implements Interaction{
       this.itemCount = itemCount;
    }
    
+   /**
+    * Give user a question, they have 3 tries to guess correctly. If they answer corretly, they will recive reward item
+    */
    @Override
    public void interact() {
       int tryCounter = 0;
@@ -52,6 +55,7 @@ public class Puzzle implements Interaction{
             System.out.println("Špantně, zkus znova");
             tryCounter++;
          }
+         System.out.println("Vyčerpal jsi pokusy");
       }
       
       

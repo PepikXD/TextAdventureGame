@@ -4,6 +4,9 @@ import main.utils.*;
 
 import java.util.*;
 
+/**
+ * Singleton class used for getting global access
+ */
 public final class GameEngine {
     
     private static GameEngine INSTANCE;
@@ -11,7 +14,10 @@ public final class GameEngine {
     private static CommandProcessor commandProcessor;
     
     private static boolean running = true;
-
+    
+    /**
+     * Main game loop
+     */
     public void start() {
         try {
             
@@ -33,6 +39,10 @@ public final class GameEngine {
     
     private GameEngine(){}
     
+    /**
+     * Ensures the is one and only one instace of GameEngine created
+     * @return GameEngine object
+     */
     public static GameEngine getInstance(){
         if(INSTANCE == null) {
             INSTANCE = new GameEngine();

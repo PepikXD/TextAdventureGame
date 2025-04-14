@@ -20,7 +20,11 @@ public class CommandProcessor {
         commands.put("move", new MoveCommand());
         commands.put("use", new UseCommand());
     }
-
+    
+    /**
+     * Processes the use command input and calls corespnding command
+     * @param input command input from user
+     */
     public void process(String input) {
         String[] parts = input.trim().split(" ");
         if (parts.length == 0) return;

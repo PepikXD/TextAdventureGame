@@ -7,6 +7,11 @@ import java.io.*;
 
 public class GameLoader {
     
+    /**
+     * Creates World object from JSON file
+     * @param filePath path to JSON file
+     * @return world object created from JSON
+     */
     public static World loadWorld(String filePath) {
         
         ObjectMapper objectMapper = new ObjectMapper();

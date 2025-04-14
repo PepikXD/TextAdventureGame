@@ -1,6 +1,7 @@
 package main.interactions;
 
 import com.fasterxml.jackson.annotation.*;
+import main.*;
 import main.interactions.dialogue.*;
 
 public class Dialogue implements Interaction{
@@ -19,8 +20,11 @@ public class Dialogue implements Interaction{
               '}';
    }
    
+   /**
+    * Starts the dialog
+    */
    @Override
    public void interact() {
-      DialogueManager.startDialogue(rootNode,/* GameEngine.getInstance().getWorld().getCurrentRoom().getNpc().getName()*/ "NEGR");
+      DialogueManager.startDialogue(rootNode, GameEngine.getInstance().getWorld().getCurrentRoom().getNpc().getName());
    }
 }

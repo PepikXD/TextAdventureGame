@@ -24,6 +24,10 @@ public class Challange implements Interaction{
       this.numbers = generateNumbers();
    }
    
+   /**
+    * Generates 'numberCount' random numbers between 1 and 'maxNumber', user needs to guess atleast 'requiredCorrect' correctly in 'maxGuesses' tries
+    * If successful recieves item
+    */
    @Override
    public void interact() {
       numbers = generateNumbers();
@@ -70,7 +74,10 @@ public class Challange implements Interaction{
       
    }
    
-   
+   /**
+    * Generates random numbers
+    * @return Sent of random numbers
+    */
    private Set<Integer> generateNumbers() {
       Random rand = new Random();
       Set<Integer> numbers = new HashSet<>();

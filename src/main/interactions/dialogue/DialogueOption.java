@@ -50,6 +50,11 @@ public class DialogueOption {
       return outcomeText;
    }
    
+   /**
+    * Runs the outcome of the selected option
+    *    Prints outcome text if exist
+    *    Gives item if exist
+    */
    public void triggerOutcome() {
       if (getOutcomeText() != null) {
          System.out.println(getOutcomeText());

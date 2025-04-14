@@ -6,6 +6,9 @@ public class InventoryEntry {
    private Item item;
    private int quantity;
    
+   /**
+    * Hold the Item object and stored quantity
+    */
    public InventoryEntry() {
    }
    

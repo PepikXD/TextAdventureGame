@@ -6,6 +6,12 @@ import main.interactions.*;
 import java.io.*;
 
 public class InteractionLoader {
+   
+   /**
+    * Create interaction from JSON file. Interaction type is picked by the word before '_' in file name
+    * @param filePath path of JSON file
+    * @return Interaction object
+    */
    public static Interaction loadInteraction(String filePath) throws Exception {
       
       if (filePath == null) {
